@@ -1,0 +1,18 @@
+h1 {
+  color: #00008B;
+  font-size: 300%;
+  font-family: Acme, Arial, sans-serif;
+  text-align: center;
+}
+P {
+  padding-left: 30px;
+  text-align: justify;
+  color: 1560BD;
+  font-size: 150%;
+}
+
+
+body {
+    background-image: radial-gradient(circle, #F0F8FF, #00FF7F);
+}
+
